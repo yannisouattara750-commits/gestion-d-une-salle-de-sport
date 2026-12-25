@@ -1,0 +1,52 @@
+<?php
+
+return [
+    'after' => 'Le champ :attribute doit être une date postérieure au :date.',
+    'after_or_equal' => 'Le champ :attribute doit être une date égale ou postérieure à : :date.',
+    'array' => 'Le champ :attribute est invalide.',
+    'before' => 'Le champ :attribute doit être une date passée.',
+    'before_or_equal' => 'Le champ :attribute ne peut pas être une date future.',
+    'between' => ['numeric' => 'Le champ :attribute doit être compris entre :min et :max.'],
+    'confirmed' => 'Les deux saisies du champ :attribute sont différentes.',
+    'current_password' => 'Ce mot de passe est incorrect.',
+    'date' => 'Le champ :attribute doit être une date valide.',
+    'date_format' => 'Le champ :attribute doit suivre le format AAAA-MM.',
+    'dimensions' => 'Cette image est trop grande.',
+    'email' => 'Le champ :attribute doit être une adresse e-mail valide.',
+    'exists' => 'La valeur du champ :attribute est introuvable.',
+    'extensions' => 'Choisissez un fichier de type : :values.',
+    'file' => 'Le champ :attribute doit être un fichier.',
+    'image' => 'Le champ :attribute doit être une image.',
+    'in' => 'La valeur du champ :attribute n\'est pas dans la liste.',
+    'integer' => 'Le champ :attribute doit être un nombre entier.',
+    'max' => [
+        'array' => 'Le champ :attribute contient trop d\'éléments.',
+        'file' => 'Ce fichier dépasse la taille maximale de :max Ko.',
+        'numeric' => 'Le champ :attribute ne peut pas dépasser :max.',
+        'string' => 'Le champ :attribute ne peut pas dépasser :max caractères.',
+    ],
+    'mimes' => 'Choisissez un fichier de type : :values.',
+    'min' => [
+        'numeric' => 'Le champ :attribute doit valoir au moins :min.',
+        'string' => 'Le champ :attribute doit contenir au moins :min caractères.',
+    ],
+    'numeric' => 'Le champ :attribute doit être un nombre.',
+    'password' => [
+        'letters' => 'Le champ :attribute doit contenir au moins une lettre.',
+        'numbers' => 'Le champ :attribute doit contenir au moins un chiffre.',
+    ],
+    'regex' => 'Le format du champ :attribute est invalide.',
+    'required' => 'Le champ :attribute est obligatoire.',
+    'string' => 'Le champ :attribute doit être un texte.',
+    'unique' => 'La valeur du champ :attribute est déjà utilisée.',
+    'uploaded' => 'Le fichier n\'a pas pu être envoyé. Vérifiez sa taille.',
+
+    'attributes' => [
+        'email' => '« E-mail »',
+        'password' => '« Mot de passe »',
+        'nom' => '« Nom »',
+        'prenom' => '« Prénom »',
+        'fichier' => '« Fichier »',
+        'photo' => '« Photo »',
+    ],
+];
